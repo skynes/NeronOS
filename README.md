@@ -30,7 +30,7 @@ That service performs actions that require permissions ordinary apps don’t hav
 
 Neron handles simple commands right on your phone. For more complex tasks, you can connect Neron Cloud or your own AI agent with an OpenAI, Anthropic or Google subscription.
 
-You decide which phone features the agent can access. You can also lift all restrictions and grant it **Full Access** to make decisions and carry out your tasks.
+> You decide which phone features the agent can access. You can also lift all restrictions and grant it **Full Access** to make decisions and carry out your tasks.
 
 NeronOS also supports MCP. You can connect your phone to your computer and use your own AI agent.
 
